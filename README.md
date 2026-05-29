@@ -13,12 +13,12 @@ El complemento soporta análisis multisemilla y exportación de resultados a cap
 
 # Funcionalidades
 
-✅ Selección aguas arriba  
-✅ Selección aguas abajo  
-✅ Soporte para múltiples puntos de inicio  
-✅ Soporte para múltiples líneas seleccionadas  
-✅ Exportación a capa temporal  
-✅ Recorte virtual desde puntos intermedios  
+Selección aguas arriba  
+Selección aguas abajo  
+Soporte para múltiples puntos de inicio  
+Soporte para múltiples líneas seleccionadas  
+Exportación a capa temporal  
+Recorte virtual desde puntos intermedios  
 
 ---
 
